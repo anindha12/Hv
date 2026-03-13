@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random odd and even number</title>
+    <link rel="stylesheet" href="random.css">
+</head>
+<body>
+    <main>
+        <section class="random-number">
+            <header>
+                <h1>Random Odd and Even Number Generator</h1>
+            </header>
+
+            <div class="number-display">
+                <span id="number">00</span>
+            </div>
+
+            <div class="controls">
+                <button id="button-generate-odd">Generate Odd</button>
+                <button id="button-generate-even">Generate Even</button>
+                <button id="button-reset">Reset</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const num = document.getElementById("number");
+
+        document.getElementById("button-generate-odd").onclick = () => {
+            num.textContent = 2 * Math.floor(Math.random() * 50) + 1;
+        };
+
+        document.getElementById("button-generate-even").onclick = () => {
+            num.textContent = 2 * Math.floor(Math.random() * 50) + 2;
+        };
+
+        document.getElementById("button-reset").onclick = () => {
+            num.textContent = "00";
+        };
+    </script>
+</body>
+</html>   
